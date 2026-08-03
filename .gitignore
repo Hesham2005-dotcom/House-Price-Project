@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Data and Models (Too large for GitHub)
+*.csv
+*.pkl
+data/
+backend/models/*.pkl
+
+# Environment Variables
+.env
+.env.local
+
+# IDEs and Tools
+.vscode/
+.idea/
+.pytest_cache/
